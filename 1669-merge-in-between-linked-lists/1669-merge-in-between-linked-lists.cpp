@@ -19,6 +19,12 @@ public:
         for (int i = 0; i < a - 1; i++) {
             prev = prev->next;
         }
+        ListNode* curr = prev->next;
+        while (curr != front) {
+            ListNode* temp = curr;
+            curr = curr->next;
+            delete temp;
+        }
         prev->next = list2;
         while (prev->next != nullptr) {
             prev = prev->next;
