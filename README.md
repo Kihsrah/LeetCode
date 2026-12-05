@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Kihsrah/LeetCode/tree/master/0001-two-sum) |
 | [0142-linked-list-cycle-ii](https://github.com/Kihsrah/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Kihsrah/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0383-ransom-note](https://github.com/Kihsrah/LeetCode/tree/master/0383-ransom-note) |
 | [0496-next-greater-element-i](https://github.com/Kihsrah/LeetCode/tree/master/0496-next-greater-element-i) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Kihsrah/LeetCode/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Stack
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0165-compare-version-numbers](https://github.com/Kihsrah/LeetCode/tree/master/0165-compare-version-numbers) |
 | [0316-remove-duplicate-letters](https://github.com/Kihsrah/LeetCode/tree/master/0316-remove-duplicate-letters) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Kihsrah/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
+| [0383-ransom-note](https://github.com/Kihsrah/LeetCode/tree/master/0383-ransom-note) |
 | [0412-fizz-buzz](https://github.com/Kihsrah/LeetCode/tree/master/0412-fizz-buzz) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Kihsrah/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1446-consecutive-characters](https://github.com/Kihsrah/LeetCode/tree/master/1446-consecutive-characters) |
@@ -216,4 +218,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Kihsrah/LeetCode/tree/master/0023-merge-k-sorted-lists) |
+## Counting
+|  |
+| ------- |
+| [0383-ransom-note](https://github.com/Kihsrah/LeetCode/tree/master/0383-ransom-note) |
 <!---LeetCode Topics End-->
