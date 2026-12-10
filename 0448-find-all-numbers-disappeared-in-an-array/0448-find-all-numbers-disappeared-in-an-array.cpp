@@ -1,17 +1,15 @@
 class Solution {
 public:
     vector<int> findDisappearedNumbers(vector<int>& nums) {
-        unordered_set<int> set;
         vector<int> ans;
-        int MAX = 0;
-        for (int i = 0; i < nums.size(); i++) {
-            MAX++;
-            set.insert(nums[i]);
+        int i = 0;
+        while (i < nums.size()) {
+            int correct_index = nums[i] - 1;
+            if (nums[i] != nums[correct_index]) swap(nums[i], nums[correct_index]);
+            else i++;
         }
-        for (int i = 1; i <= MAX; i++) {
-            if (set.count(i) == 0) {
-                ans.push_back(i);
-            }
+        for (int i = 0; i < nums.size(); i++) {
+            if (nums[i] != i + 1) ans.push_back(i + 1);
         }
         return ans;
     }
