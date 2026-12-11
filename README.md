@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0507-perfect-number](https://github.com/Kihsrah/LeetCode/tree/master/0507-perfect-number) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Kihsrah/LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Kihsrah/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
+| [1518-water-bottles](https://github.com/Kihsrah/LeetCode/tree/master/1518-water-bottles) |
 | [2119-a-number-after-a-double-reversal](https://github.com/Kihsrah/LeetCode/tree/master/2119-a-number-after-a-double-reversal) |
 | [2525-categorize-box-according-to-criteria](https://github.com/Kihsrah/LeetCode/tree/master/2525-categorize-box-according-to-criteria) |
 | [3360-stone-removal-game](https://github.com/Kihsrah/LeetCode/tree/master/3360-stone-removal-game) |
@@ -209,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/Kihsrah/LeetCode/tree/master/0412-fizz-buzz) |
+| [1518-water-bottles](https://github.com/Kihsrah/LeetCode/tree/master/1518-water-bottles) |
 | [1929-concatenation-of-array](https://github.com/Kihsrah/LeetCode/tree/master/1929-concatenation-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Kihsrah/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2974-minimum-number-game](https://github.com/Kihsrah/LeetCode/tree/master/2974-minimum-number-game) |
