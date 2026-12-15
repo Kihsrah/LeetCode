@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0203-remove-linked-list-elements](https://github.com/Kihsrah/LeetCode/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Kihsrah/LeetCode/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/Kihsrah/LeetCode/tree/master/0231-power-of-two) |
+| [0509-fibonacci-number](https://github.com/Kihsrah/LeetCode/tree/master/0509-fibonacci-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Kihsrah/LeetCode/tree/master/0231-power-of-two) |
 | [0412-fizz-buzz](https://github.com/Kihsrah/LeetCode/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/Kihsrah/LeetCode/tree/master/0507-perfect-number) |
+| [0509-fibonacci-number](https://github.com/Kihsrah/LeetCode/tree/master/0509-fibonacci-number) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Kihsrah/LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Kihsrah/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1518-water-bottles](https://github.com/Kihsrah/LeetCode/tree/master/1518-water-bottles) |
@@ -268,4 +270,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Kihsrah/LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Kihsrah/LeetCode/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Kihsrah/LeetCode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
