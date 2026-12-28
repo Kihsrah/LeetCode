@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Kihsrah/LeetCode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [1768-merge-strings-alternately](https://github.com/Kihsrah/LeetCode/tree/master/1768-merge-strings-alternately) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Kihsrah/LeetCode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [3794-reverse-string-prefix](https://github.com/Kihsrah/LeetCode/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Kihsrah/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Recursion
 |  |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1768-merge-strings-alternately](https://github.com/Kihsrah/LeetCode/tree/master/1768-merge-strings-alternately) |
 | [1844-replace-all-digits-with-characters](https://github.com/Kihsrah/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Kihsrah/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3794-reverse-string-prefix](https://github.com/Kihsrah/LeetCode/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Kihsrah/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Bracket Sequences
 |  |
