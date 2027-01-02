@@ -4,8 +4,8 @@ public:
         int first = INT_MIN;
         int second = INT_MIN;
         for (int i = 0; i < s.size(); i++) {
-            while (i < s.size() && !(isdigit(s[i]))) {
-                i++;
+            if (!(isdigit(s[i]))) {
+                continue;
             }
             int temp = s[i] - '0';
             if (temp > first) {
